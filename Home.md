@@ -3,4 +3,5 @@ The wiki for the Plaster Plethora project.
 Templates
 ----------
 
-* [[Template overview|Templates]]
+* [[Template concept|A template explained]]
+* [[Template list|Templates]]
