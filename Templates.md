@@ -5,4 +5,4 @@ Template list
 
 **PS-AdvModule+InvokeBuild+Log4Net+Pester**
 * Short description: _Helps you create an anvanced PowerShell module. Has VS Code integration. Is ready for Pester and can help you build the project via Invoke Build. Log4Net is included for all your logging pleasures._
-* For [[Details on the template|PS-AdvModule+InvokeBuild+Log4Net+Pester]]
+* [[Template details|PS-AdvModule+InvokeBuild+Log4Net+Pester]]
