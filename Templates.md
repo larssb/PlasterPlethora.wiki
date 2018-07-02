@@ -1,2 +1,1 @@
-This project is all about Plaster templates. This section of the wiki will give an overview of the templates included in the project and details on each one.
-The specific templates have their own sub-page.
+This page gives an overview of the templates included in the project. By simply listing them with an added small descriptive text. For more details on a template. Click the one you are interested in and you will be taken to the sub-page of the specific template.
